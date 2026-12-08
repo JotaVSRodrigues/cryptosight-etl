@@ -61,7 +61,7 @@ def inserir_no_banco(registros):
         return
 
     cursor.executemany(
-        "insert into medicao_rede (id_farm, latencia_pool, latencia_dns, latencia_gateway, timestamp_medicao) values (%s, %s, %s, %s, %s)",
+        "insert into medicao_latencia_pool (id_farm, latencia_pool, latencia_dns, latencia_gateway) values (%s, %s, %s, %s)",
         linhas,
     )
     conexao.commit()
